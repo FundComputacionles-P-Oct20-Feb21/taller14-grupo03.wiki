@@ -1,0 +1,26 @@
+# Data Science o Ciencia de Datos
+
+***
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/DataScience.png)
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/Imagen1.png)
+
+* **Python:** Es un lenguaje de programación interpretado cuya filosofía hace hincapié en la legibilidad de su código.  Se trata de un lenguaje de programación multiparadigma, ya que soporta orientación a objetos, programación imperativa y, en menor medida, programación funcional.
+Es un lenguaje interpretado, dinámico y multiplataforma.
+Extensiones que tiene Python: py, pyc, pyd, pyo, pyw, pyz.
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/python-img.png)
+
+*  **Anaconda:** Anaconda es una Suite de código abierto que abarca una serie de aplicaciones, librerías y conceptos diseñados para el desarrollo de la Ciencia de datos con Python. 
+En líneas generales Anaconda Distribution es una distribución de Python que funciona como un gestor de entorno, un gestor de paquetes y que posee una colección de más de 720 paquetes de código abierto.
+Anaconda Distribution se agrupa en 4 sectores o soluciones tecnológicas, Anaconda Navigator, Anaconda Project.
+Las librerías de Ciencia de datos y Conda. Todas estas se instalan de manera automática y en un procedimiento muy sencillo.
+Anaconda Distribution se agrupa en 4 sectores o soluciones tecnológicas, Anaconda Navigator, Anaconda Project, Las librerías de Ciencia de datos y Conda.
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/anaconda-img.jpg)
+
+* **Julia:** 
+
+*  **MathLab:** Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compilador ANSI se convierte en C, tiene una amplia gama de aplicaciones entre ellas una es el Big Data, en este ámbito tiene varias ventajas; por ejemplo la rapidez para procesar los datos, a su accesibilidad, almacenamiento, visualización de tendencias, entre otros. Y al se de licencia es uno de los contras para su uso.
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/MathLab.png)
