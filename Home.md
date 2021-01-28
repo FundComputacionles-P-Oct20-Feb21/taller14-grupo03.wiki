@@ -121,4 +121,7 @@ Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compi
 * https://www.maximaformacion.es/blog-dat/que-es-la-ciencia-de-datos/
 * https://aprende-web.net/progra/sql/sql_2.php
 * https://www.maximaformacion.es/blog-dat/que-es-r-software/
+* https://la.mathworks.com/help/stats/data-import-and-export.html
+* https://www.scala-lang.org/files/archive/api/current/#package
+* https://sites.google.com/site/primerosistems/materias/algoritmos/librerias-java
 * 
