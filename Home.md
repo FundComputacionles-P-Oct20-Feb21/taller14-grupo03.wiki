@@ -35,21 +35,46 @@ Julia es un lenguaje de programación homoicónico, multiplataforma y multiparad
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/Julia-lib.png)
 
+* **SQL:** 
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/sql-logo.jpg)
+
+Es un lenguaje de texto plano, que podemos usar desde cualquier editor de textos. Nos permite acceder y manipular las bases de datos. Para usarlo con páginas web debemos usarlo conjuntamente con otros lenguajes.
+Con SQL podemos hacer las siguientes operaciones en el programa que gestiona las bases de datos:
+>   -  Crear nuevas bases de datos.
+>   -  Crear nuevas tablas en una base de datos.
+>   -  Crear nuevos registros en las tablas de una base de datos
+>   -  Crear tablas de consulta en una base de datos.
+>   -  Borrar tablas o bases de datos.
+>   -  Borrar registros.
+>   -  Cambiar uno o varios datos de un registro.
+>   -  Mostrar los datos de una tabla o consulta.
+>   -  Buscar y mostrar sólo algunos datos de una tabla o consulta, poniendo una serie de condiciones para la búsqueda
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/sql-l.jpeg)
 
 * **Java:** 
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/java-logo.jpg)
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/Java.jpeg)
 
 * **Scala:**
 
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/Scala_logo.png)
+
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/scala.png)
+
+
+* **R:**
+
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/r-logo.png)
 
 *  **MathLab:** 
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/matlab-logo.jpg)
 
 Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compilador ANSI se convierte en C, tiene una amplia gama de aplicaciones entre ellas una es el Big Data, en este ámbito tiene varias ventajas; por ejemplo la rapidez para procesar los datos, a su accesibilidad, almacenamiento, visualización de tendencias, entre otros. Y al se de licencia es uno de los contras para su uso.
-
 
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/MathLab.png)
