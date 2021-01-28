@@ -33,6 +33,7 @@ Extensiones que tiene Python: py, pyc, pyd, pyo, pyw, pyz.
 
 Julia es un lenguaje de programación homoicónico, multiplataforma y multiparadigma de tipado dinámico de alto nivel y alto desempeño para la computación genérica,  técnica y científica, con una sintaxis similar a la de otros entornos de computaciones similares. El nombre del lenguaje Julia fue una ocurrencia de los creadores.
 
+https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/Julia.png
 
 *  **MathLab:** 
 
