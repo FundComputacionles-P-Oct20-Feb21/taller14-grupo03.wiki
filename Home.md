@@ -14,7 +14,7 @@ Es un lenguaje de programación interpretado cuya filosofía hace hincapié en l
 Es un lenguaje interpretado, dinámico y multiplataforma.
 Extensiones que tiene Python: py, pyc, pyd, pyo, pyw, pyz.
 
-
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/python-l.png)
 
 > -  **Anaconda:** 
 
