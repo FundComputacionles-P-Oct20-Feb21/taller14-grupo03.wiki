@@ -125,3 +125,6 @@ Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compi
 * https://www.scala-lang.org/files/archive/api/current/#package
 * https://sites.google.com/site/primerosistems/materias/algoritmos/librerias-java
 * https://mappinggis.com/2019/07/lenguajes-de-programacion-para-realizar-ciencia-de-datos/+
+* https://es.wikipedia.org/wiki/Julia_(lenguaje_de_programaci%C3%B3n)
+* https://medium.com/@danielVer91/las-6-herramientas-que-dominan-la-ciencia-de-datos-de-c%C3%B3digo-abierto-457757b3c6d6
+* https://www.iartificial.net/librerias-de-python-para-machine-learning/
