@@ -112,3 +112,10 @@ Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compi
 >     -  No es una opción de propósito general.
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/MathLab.png)
+
+
+***
+
+#Bibliografía:
+
+* https://www.maximaformacion.es/blog-dat/que-es-la-ciencia-de-datos/
