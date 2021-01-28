@@ -119,3 +119,6 @@ Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compi
 # Bibliografía:
 
 * https://www.maximaformacion.es/blog-dat/que-es-la-ciencia-de-datos/
+* https://aprende-web.net/progra/sql/sql_2.php
+* https://www.maximaformacion.es/blog-dat/que-es-r-software/
+* 
