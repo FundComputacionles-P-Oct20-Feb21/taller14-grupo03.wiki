@@ -70,6 +70,17 @@ Con SQL podemos hacer las siguientes operaciones en el programa que gestiona las
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/r-logo.png)
 
+R fue creado en 1992 en Nueva Zelanda por Ross Ihaka y Robert Gentleman.
+es un ambiente de programación formado por un conjunto de herramientas muy flexibles que pueden ampliarse fácilmente mediante paquetes, librerías o definiendo nuestras propias funciones.
+
+R software es un entorno y lenguaje de programación diseñado para el análisis estadístico, es un lenguaje orientado a objetos, también lenguaje interpretado y no compilado
+
+Ventajas
+Es una herramienta muy poderosa para todo tipo de procesamiento y manipulación de datos.
+Consume pocos recursos informáticos.
+R trabaja con otros lenguajes y permite leer datos de otros softwares como SPSS, SAS, Excel, etc.
+Gran cantidad de información sobre sus funciones y paquetes de funciones.
+
 *  **MathLab:** 
 
 ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo03/blob/main/Archivos/matlab-logo.jpg)
