@@ -124,4 +124,4 @@ Es un entorno que se ejecuta con su propio lenguaje M aunque utilizando el compi
 * https://la.mathworks.com/help/stats/data-import-and-export.html
 * https://www.scala-lang.org/files/archive/api/current/#package
 * https://sites.google.com/site/primerosistems/materias/algoritmos/librerias-java
-* 
+* https://mappinggis.com/2019/07/lenguajes-de-programacion-para-realizar-ciencia-de-datos/+
